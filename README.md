@@ -1,64 +1,19 @@
-# Hi, I'm Gopikrishna 👋
+# Hi, I’m GopiKrishna
 
-I am a Senior Full .NET Developer and Azure Cloud enthusiast focused on building enterprise-grade applications, cloud-native solutions, and AI-powered systems.
+I’ve spent **10+ years building C# and .NET applications**. For Azure deployments, I built a scheduling editor that shows planners how a delay affects later tasks before they save a change.
 
-I enjoy designing scalable backend architectures, modern frontend applications, and automation workflows that solve real-world problems.
+[Portfolio](https://gopi-krishna-ai.woolly-peony-0923.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/gopikrishna-angirekula-a030a731/) · [YouTube](https://www.youtube.com/@CodewithAngirekula)
 
----
+## Applied AI projects
 
-## 🛠️ Core Technical Skills
+### [AI Video Studio](https://github.com/agk246/AIAnimateContentCreation)
 
-* **Backend:** C#, .NET, ASP.NET Core Web API, Entity Framework Core
-* **Frontend:** Angular, React, TypeScript, Tailwind CSS, Angular Signals
-* **Cloud & Data:** Azure, Kusto / ADX, Cosmos DB, Redis, SQL
-* **AI Engineering:** LLM Integration, Semantic Kernel, Multi-Agent Workflows, Prompt Engineering
-* **Tools:** Git, GitHub, Visual Studio, VS Code, GitHub Copilot
-* **Automation & Media:** FFmpeg, TTS Pipelines, Social Media API Integration
+My multi-agent pipeline turns a topic into a narrated video. Short clips and longer explainers share scene planning and narration. Explainers add research and a final quality review.
 
----
+**ASP.NET Core · Angular · FFmpeg** · [Explore the pipeline router](https://github.com/agk246/AIAnimateContentCreation/blob/master/src/backend/AIAnimateContentCreation/Agents/Pipeline/VideoPipelineOrchestrator.cs)
 
-## 🚀 What I'm Building
+### [AI Job Assistant](https://github.com/agk246/job-automation-public)
 
-I am currently building **AIAnimateContentCreation**, an AI-powered content generation platform that automates the process of creating scripts, scenes, images, voiceovers, and videos.
+See which job requirements a résumé supports and where the gaps are. I added semantic matching to find relevant experience that keyword searches miss, and cached embeddings to reduce repeat API calls.
 
-### Key Highlights
-
-* Multi-agent architecture for research, content generation, narration, image generation, video creation, and publishing
-* .NET backend with clean service-based architecture
-* Angular frontend for managing content workflows
-* AI model integration for scriptwriting, visual planning, and automation
-* Media pipeline using image, audio, and video processing
-* Social media publishing workflow for platforms like YouTube, Instagram, and Facebook
-
----
-
-## 📌 Focus Areas
-
-* Enterprise .NET application development
-* Azure cloud architecture
-* AI agent-based systems
-* Semantic Kernel and custom AI plugins
-* Angular frontend architecture
-* Developer productivity using GitHub Copilot and AI tools
-
----
-
-## 📈 GitHub Statistics
-
-<img src="https://github-readme-stats.vercel.app/api?username=agk246&show_icons=true&theme=visual_studio_code&count_private=true" alt="Gopikrishna's GitHub Stats" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=agk246&layout=compact&theme=visual_studio_code" alt="Top Languages" width="48%" />
-
----
-
-## 📺 Follow My Work
-
-* YouTube: [Code with Angirekula](https://www.youtube.com/@CodewithAngirekula)
-* Facebook: [AiContentlabs](https://www.facebook.com/CodewithAngirekula/)
-
----
-
-## 🤝 Connect With Me
-
-I am passionate about building real-world applications, learning new technologies, and sharing practical developer knowledge with the community.
-
-Developers interested in exploring, learning from, or collaborating on my projects can connect with me through GitHub or my social channels.
+**Semantic Kernel · .NET · SQLite** · [Explore the skill matcher](https://github.com/agk246/job-automation-public/blob/main/backend/src/JobAutomation.Application/Resume/Pipeline/SemanticSkillMatcher.cs) · [View formatter tests](https://github.com/agk246/job-automation-public/blob/main/backend/tests/JobAutomation.Tests/Resume/ResumeFormatterTests.cs)
