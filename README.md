@@ -12,6 +12,8 @@ My 17-agent video pipeline turns a topic into a narrated video. Short clips and 
 
 `Topic` → `Scene planning` → `Narration & visuals` → `Video assembly`
 
+![AI Video Studio sequence architecture: short and long video routing, research, shared planning and media stages](assets/ai-video-studio-sequence.svg)
+
 **ASP.NET Core · Angular · FFmpeg · Agent orchestration** · [Explore the pipeline router](https://github.com/agk246/AIAnimateContentCreation/blob/master/src/backend/AIAnimateContentCreation/Agents/Pipeline/VideoPipelineOrchestrator.cs)
 
 ### [AI Job Assistant](https://github.com/agk246/job-automation-public)
@@ -19,6 +21,8 @@ My 17-agent video pipeline turns a topic into a narrated video. Short clips and 
 See which job requirements a résumé supports and where the gaps are. I added semantic matching to find relevant experience that keyword searches miss, and cached embeddings to reduce repeat API calls.
 
 `Résumé + job description` → `Semantic matching` → `Skill gap analysis`
+
+![AI Job Assistant semantic evidence map: skill coverage, cache decisions, cosine similarity and review](assets/ai-job-assistant-evidence-map.svg)
 
 **Semantic Kernel · .NET · SQLite · Embeddings** · [Explore the skill matcher](https://github.com/agk246/job-automation-public/blob/main/backend/src/JobAutomation.Application/Resume/Pipeline/SemanticSkillMatcher.cs) · [View formatter tests](https://github.com/agk246/job-automation-public/blob/main/backend/tests/JobAutomation.Tests/Resume/ResumeFormatterTests.cs)
 
